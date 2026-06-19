@@ -1,10 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="9" fill="#07100c"/>
-  <path d="M11 16 L21 8" stroke="#2bd4a0" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
-  <path d="M11 16 L21 16" stroke="#2bd4a0" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
-  <path d="M11 16 L21 24" stroke="#2bd4a0" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
-  <circle cx="10" cy="16" r="3.4" fill="#2bd4a0"/>
-  <circle cx="22" cy="8" r="2.1" fill="#eaf2ed"/>
-  <circle cx="22" cy="16" r="2.1" fill="#eaf2ed"/>
-  <circle cx="22" cy="24" r="2.1" fill="#eaf2ed"/>
+  <!-- PayRail favicon: one source node fanning out to many payouts. Bolder than the
+       in-app mark so it stays legible at 16px. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0c1a14"/>
+      <stop offset="1" stop-color="#06100b"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#bg)"/>
+  <path d="M9.5 16 L22 8.5" stroke="#2bd4a0" stroke-width="2.1" stroke-linecap="round" opacity="0.55"/>
+  <path d="M9.5 16 L22 16"  stroke="#2bd4a0" stroke-width="2.1" stroke-linecap="round" opacity="0.9"/>
+  <path d="M9.5 16 L22 23.5" stroke="#2bd4a0" stroke-width="2.1" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="9.5" cy="16" r="4" fill="#2bd4a0"/>
+  <circle cx="22.5" cy="8.5" r="2.7" fill="#eaf2ed"/>
+  <circle cx="22.5" cy="16" r="2.7" fill="#eaf2ed"/>
+  <circle cx="22.5" cy="23.5" r="2.7" fill="#eaf2ed"/>
 </svg>
