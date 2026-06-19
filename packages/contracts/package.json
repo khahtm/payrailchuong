@@ -1,0 +1,10 @@
+{
+  "name": "@payrail/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test -vv",
+    "deploy": "forge script script/DeployPayoutVault.s.sol:DeployPayoutVault --rpc-url ${RPC_URL:-local} --broadcast"
+  }
+}

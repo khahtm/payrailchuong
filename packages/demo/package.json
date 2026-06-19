@@ -1,0 +1,18 @@
+{
+  "name": "@payrail/demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "tsx src/seed-same-chain-batch.ts"
+  },
+  "dependencies": {
+    "@payrail/orchestrator": "workspace:*",
+    "@payrail/shared": "workspace:*",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
